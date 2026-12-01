@@ -6,9 +6,9 @@ Je me forme à l'analyse de données avec OpenClassrooms (parcours Data Analyst,
 
 ## Compétences
 
-**Analyse de données :** Excel · Power Query · Power BI (DAX) · SQL · Python
-**Données et automatisation :** API REST · n8n · Supabase (PostgreSQL) · IA générative
-**Aussi :** RGPD · HTML / CSS · Linux · Git
+- **Analyse de données :** Excel · Power Query · Power BI (DAX) · SQL · Python
+- **Données et automatisation :** API REST · n8n · Supabase (PostgreSQL) · IA générative
+- **Aussi :** RGPD · HTML / CSS · Linux · Git
 
 ## Projets
 
