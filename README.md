@@ -2,6 +2,8 @@
 
 **Étudiant Data Analyst, en recherche d'alternance**
 
+Mon portfolio, avec ce que j'ai trouvé dans chaque projet : **[www.maxence-bidard.me](https://www.maxence-bidard.me)**
+
 Je me forme à l'analyse de données avec OpenClassrooms (parcours Data Analyst, titre RNCP niveau 6) et je cherche une alternance pour la rentrée 2026. J'aime transformer des données brutes en décisions concrètes, et automatiser tout ce qui peut l'être.
 
 ## Compétences
